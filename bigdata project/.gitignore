@@ -1,0 +1,10 @@
+data/
+logs/
+powerbi_output/
+.env
+hadoop.env
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
